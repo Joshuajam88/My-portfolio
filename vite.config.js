@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
     plugins: [react()],
-    base: process.env.GITHUB_ACTIONS === 'true' ? '/portfolio-site-complete/' : '/',
+    base: process.env.GITHUB_ACTIONS === 'true' ? '/My-portfolio/' : '/',
     server: {
         port: 8000
     },
