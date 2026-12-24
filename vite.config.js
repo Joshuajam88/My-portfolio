@@ -5,7 +5,7 @@ export default defineConfig({
     plugins: [react()],
     base: process.env.GITHUB_ACTIONS === 'true' ? '/portfolio-site-complete/' : '/',
     server: {
-        port: 8000
+        port: 8001
     },
     build: {
         chunkSizeWarningLimit: 1000

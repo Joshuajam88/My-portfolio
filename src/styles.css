@@ -980,7 +980,18 @@ button {
     margin: 0 0 26px
 }
 
-.email-link {
+.contact-right>h2 {
+    font-size: 3vh;
+    margin: 0;
+    padding-bottom: 8px;
+}
+
+.contact-right>h2 span {
+    color: var(--lime)
+}
+
+.email-link,
+.whatsapp-link {
     display: inline-flex;
     align-items: center;
     gap: 12px;
@@ -991,7 +1002,8 @@ button {
     transition: gap .2s
 }
 
-.email-link:hover {
+.email-link:hover,
+.whatsapp-link:hover {
     gap: 18px
 }
 
